@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# JSON Server Backups
+# json-server creates these automatically if db.json is heavily modified
+db-*.json
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment Variables
+.env
+.env.local
+
+# Operating System Files
+.DS_Store
+Thumbs.db
